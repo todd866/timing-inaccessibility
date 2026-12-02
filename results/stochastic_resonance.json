@@ -1,0 +1,19 @@
+{
+"model": "noisy_threshold_population_stochastic_resonance",
+"seed_base": 2025020001,
+"params": {"theta": 0.5, "sigma": 0.5, "amp_snr": 0.15, "M_bins": 4, "chance_order_acc": 0.041667},
+"snr_power_law_fit": {
+"fitted_exponent_alpha": 0.515721,
+"published_exponent_alpha": 0.5,
+"intercept": -1.556642,
+"r2": 0.99956319
+},
+"sweep": [
+    {"N": 1, "mean_null": 0.1628, "mean_sig": 0.2385, "std_null": 0.3692, "snr_amplitude": 0.20518, "presence_acc": 0.6060, "order_acc_from_sum": 0.0510, "order_acc_per_bin": 0.0530},
+    {"N": 4, "mean_null": 0.6288, "mean_sig": 0.9513, "std_null": 0.7359, "snr_amplitude": 0.43823, "presence_acc": 0.6940, "order_acc_from_sum": 0.0380, "order_acc_per_bin": 0.0890},
+    {"N": 16, "mean_null": 2.5350, "mean_sig": 3.8443, "std_null": 1.4724, "snr_amplitude": 0.88922, "presence_acc": 0.8560, "order_acc_from_sum": 0.0390, "order_acc_per_bin": 0.1670},
+    {"N": 64, "mean_null": 10.1890, "mean_sig": 15.4872, "std_null": 2.9360, "snr_amplitude": 1.80460, "presence_acc": 0.9805, "order_acc_from_sum": 0.0370, "order_acc_per_bin": 0.3440},
+    {"N": 256, "mean_null": 40.4243, "mean_sig": 61.7497, "std_null": 5.5839, "snr_amplitude": 3.81913, "presence_acc": 1.0000, "order_acc_from_sum": 0.0340, "order_acc_per_bin": 0.7140},
+    {"N": 1024, "mean_null": 162.4490, "mean_sig": 247.6718, "std_null": 11.7646, "snr_amplitude": 7.24399, "presence_acc": 1.0000, "order_acc_from_sum": 0.0460, "order_acc_per_bin": 0.9910}
+  ]
+}

@@ -1,0 +1,76 @@
+{
+"constants_300K": {
+"kB_J_per_K": 1.380649000000e-23,
+"T_K": 300.0,
+"kBT_J": 4.141947e-21,
+"published_kBT_J": 4.1e-21,
+"kBT_ln2_J": 2.870979e-21,
+"published_kBT_ln2_J": 2.87e-21
+},
+"trb_M10": {
+"M": 10,
+"M_factorial": 3628800,
+"log2_M_factorial": 21.791061,
+"published_bits": 21.8,
+"fixed_length_capacity_bits": 22,
+"E_min_J": 6.256168e-20,
+"published_E_min_J": 6.3e-20,
+"E_min_aJ": 0.062562,
+"published_E_min_aJ": 0.063,
+"ratio_vs_1e_23_J_signal": 6256.17,
+"published_ratio": 6000
+},
+"trb_sweep": [
+    {"M": 2, "log2_M_fact": 1.000000, "ceil_bits": 1, "stirling_lower_bits": -0.885390, "E_min_J": 2.870979e-21, "stirling_holds": true},
+    {"M": 4, "log2_M_fact": 4.584963, "ceil_bits": 5, "stirling_lower_bits": 2.229220, "E_min_J": 1.316333e-20, "stirling_holds": true},
+    {"M": 6, "log2_M_fact": 9.491853, "ceil_bits": 10, "stirling_lower_bits": 6.853605, "E_min_J": 2.725091e-20, "stirling_holds": true},
+    {"M": 8, "log2_M_fact": 15.299208, "ceil_bits": 16, "stirling_lower_bits": 12.458440, "E_min_J": 4.392370e-20, "stirling_holds": true},
+    {"M": 10, "log2_M_fact": 21.791061, "ceil_bits": 22, "stirling_lower_bits": 18.792331, "E_min_J": 6.256168e-20, "stirling_holds": true},
+    {"M": 12, "log2_M_fact": 28.835455, "ceil_bits": 29, "stirling_lower_bits": 25.707210, "E_min_J": 8.278598e-20, "stirling_holds": true},
+    {"M": 16, "log2_M_fact": 44.250140, "ceil_bits": 45, "stirling_lower_bits": 40.916879, "E_min_J": 1.270412e-19, "stirling_holds": true},
+    {"M": 20, "log2_M_fact": 61.077384, "ceil_bits": 62, "stirling_lower_bits": 57.584661, "E_min_J": 1.753519e-19, "stirling_holds": true},
+    {"M": 50, "log2_M_fact": 214.208138, "ceil_bits": 215, "stirling_lower_bits": 210.058057, "E_min_J": 6.149870e-19, "stirling_holds": true},
+    {"M": 100, "log2_M_fact": 524.764993, "ceil_bits": 525, "stirling_lower_bits": 520.116115, "E_min_J": 1.506589e-18, "stirling_holds": true}
+  ],
+"sec1_2_efficiency_gap": {
+"log2_1e48_bits": 159.4525,
+"log2_1e100_bits": 332.1928,
+"published_bits_range": [160, 332],
+"E_digital_low_J": 4.577849e-19,
+"E_digital_high_J": 9.537185e-19,
+"published_E_digital_range_J": [4.6e-19, 9.5e-19],
+"landauer_gain_low": 159.45,
+"landauer_gain_high": 332.19,
+"published_landauer_gain_range": [160, 330],
+"cmos_practical_gain_low": 1.595e6,
+"cmos_practical_gain_high": 3.322e8,
+"published_cmos_gain_range": [1.0e5, 1.0e8]
+},
+"sec2_3_ephaptic": {
+"ratio_1e_23_to_kBTln2": 3.483133e-3,
+"ratio_1e_22_to_kBTln2": 3.483133e-2,
+"published_ratio_range": [3.0e-3, 3.0e-2]
+},
+"appendix_B1_protein": {
+"log10_3_pow_100": 47.712125,
+"published_log10_micro": 48,
+"log10_3_pow_100_div_1e6": 41.712125,
+"published_log10_degeneracy_low": 42,
+"dG_5_kcal_per_mol_J": 3.473848e-20,
+"dG_15_kcal_per_mol_J": 1.042154e-19,
+"published_dG_range_J": [3.5e-20, 1.0e-19],
+"E_collapse_D20_binary_J": 5.741958e-20,
+"E_collapse_D50_binary_J": 1.435489e-19
+},
+"appendix_B2_neural": {
+"photon_600nm_J": 3.310743e-19,
+"photon_500nm_J": 3.972892e-19,
+"published_photon_J_range": [3.3e-19, 4.0e-19],
+"photon_600nm_kBT": 79.932,
+"photon_500nm_kBT": 95.918,
+"published_photon_kBT_range": [80, 96],
+"E_collapse_D100_to_D1_exact_99bits_J": 2.842269e-19,
+"E_collapse_100bits_J": 2.870979e-19,
+"published_E_collapse_J": 3.0e-19
+}
+}

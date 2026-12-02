@@ -1,0 +1,52 @@
+{
+"sec4_2_neural_example": {
+"tau_c_ms": 100,
+"dt_coarse_ms": 20,
+"dt_fine_ms": 0.1,
+"refinement_ratio_r": 200,
+"delta_D_eff": 50,
+"kappa": 2,
+"exact_log10_Omega": 57.525750,
+"published_log10_Omega": 58
+},
+"appendix_A1_protein_discrepancy": {
+"resolution_term_range": [12.0, 120.0],
+"state_ratio_term_range": [42.0, 94.0],
+"printed_equation_sum_range": [54.0, 214.0],
+"published_stated_range": [42.0, 94.0],
+"note": "Published result 42-94 equals state-ratio term alone; resolution term double-counts (confirmed in CHANGELOG.md 2026-06-11)."
+},
+"appendix_A2_neural_discrepancy": {
+"D_eff_range": [50, 200],
+"kappa_range": [2, 5],
+"ratio_r": 200,
+"exact_min_log10_Omega": 23.0103,
+"exact_max_independent_log10_Omega": 230.1030,
+"at_D200_kappa5_log10_Omega": 92.0412,
+"published_range": [23, 92],
+"note": "Published upper bound 92 corresponds to D/kappa = 40 (200/5 or 80/2), not max independent ratio 200/2 = 100 (which gives 230.10)."
+},
+"table_A1_sensitivity": [
+    {"delta_D_eff": 30, "kappa": 2, "ratio": 50, "exact_log10_Omega": 25.4846, "rounded_int": 25, "published_int": 25, "diff_from_rounded": 0},
+    {"delta_D_eff": 30, "kappa": 2, "ratio": 200, "exact_log10_Omega": 34.5154, "rounded_int": 35, "published_int": 34, "diff_from_rounded": -1},
+    {"delta_D_eff": 30, "kappa": 2, "ratio": 500, "exact_log10_Omega": 40.4846, "rounded_int": 40, "published_int": 40, "diff_from_rounded": 0},
+    {"delta_D_eff": 50, "kappa": 2, "ratio": 50, "exact_log10_Omega": 42.4743, "rounded_int": 42, "published_int": 42, "diff_from_rounded": 0},
+    {"delta_D_eff": 50, "kappa": 2, "ratio": 200, "exact_log10_Omega": 57.5257, "rounded_int": 58, "published_int": 58, "diff_from_rounded": 0},
+    {"delta_D_eff": 50, "kappa": 2, "ratio": 500, "exact_log10_Omega": 67.4743, "rounded_int": 67, "published_int": 68, "diff_from_rounded": 1},
+    {"delta_D_eff": 80, "kappa": 2, "ratio": 50, "exact_log10_Omega": 67.9588, "rounded_int": 68, "published_int": 68, "diff_from_rounded": 0},
+    {"delta_D_eff": 80, "kappa": 2, "ratio": 200, "exact_log10_Omega": 92.0412, "rounded_int": 92, "published_int": 92, "diff_from_rounded": 0},
+    {"delta_D_eff": 80, "kappa": 2, "ratio": 500, "exact_log10_Omega": 107.9588, "rounded_int": 108, "published_int": 108, "diff_from_rounded": 0},
+    {"delta_D_eff": 50, "kappa": 3, "ratio": 50, "exact_log10_Omega": 28.3162, "rounded_int": 28, "published_int": 28, "diff_from_rounded": 0},
+    {"delta_D_eff": 50, "kappa": 3, "ratio": 200, "exact_log10_Omega": 38.3505, "rounded_int": 38, "published_int": 38, "diff_from_rounded": 0},
+    {"delta_D_eff": 50, "kappa": 3, "ratio": 500, "exact_log10_Omega": 44.9828, "rounded_int": 45, "published_int": 45, "diff_from_rounded": 0},
+    {"delta_D_eff": 50, "kappa": 5, "ratio": 50, "exact_log10_Omega": 16.9897, "rounded_int": 17, "published_int": 17, "diff_from_rounded": 0},
+    {"delta_D_eff": 50, "kappa": 5, "ratio": 200, "exact_log10_Omega": 23.0103, "rounded_int": 23, "published_int": 23, "diff_from_rounded": 0},
+    {"delta_D_eff": 50, "kappa": 5, "ratio": 500, "exact_log10_Omega": 26.9897, "rounded_int": 27, "published_int": 27, "diff_from_rounded": 0}
+  ],
+"v2_fig4_script_check_D100": {
+"E_digital_J": 9.537185e-19,
+"E_continuous_J": 1.907437e-18,
+"ratio_continuous_over_digital": 2.0000,
+"note": "In v2.0/figures/generate_figures.py lines 546-551, both curves are linear in D, and with k=10 vs L/eps=100, E_continuous = 2 * E_digital."
+}
+}

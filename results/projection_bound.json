@@ -1,0 +1,41 @@
+{
+"max_entropy_kl_identity_error": 5.329e-15,
+"kl_regimes_N64_to_N4": [
+    {"case": "uniform_to_uniform_typical_set", "beta_pre": 0.0, "beta_post": 0.0, "geom_nats": 2.772589, "KL_pre_nats": 0.000000, "KL_post_nats": 0.000000, "full_bound_nats": 2.772589, "typical_set_overestimates": false, "full_bound_J": 1.148392e-20, "typical_set_bound_J": 1.148392e-20},
+    {"case": "peaked_pre_uniform_post", "beta_pre": 2.0, "beta_post": 0.0, "geom_nats": 2.772589, "KL_pre_nats": 0.155956, "KL_post_nats": 0.000000, "full_bound_nats": 2.616633, "typical_set_overestimates": true, "full_bound_J": 1.083795e-20, "typical_set_bound_J": 1.148392e-20},
+    {"case": "strongly_peaked_pre_uniform_post", "beta_pre": 5.0, "beta_post": 0.0, "geom_nats": 2.772589, "KL_pre_nats": 0.662978, "KL_post_nats": 0.000000, "full_bound_nats": 2.109610, "typical_set_overestimates": true, "full_bound_J": 8.737894e-21, "typical_set_bound_J": 1.148392e-20},
+    {"case": "uniform_pre_peaked_post", "beta_pre": 0.0, "beta_post": 2.0, "geom_nats": 2.772589, "KL_pre_nats": 0.000000, "KL_post_nats": 0.233655, "full_bound_nats": 3.006243, "typical_set_overestimates": false, "full_bound_J": 1.245170e-20, "typical_set_bound_J": 1.148392e-20},
+    {"case": "uniform_pre_strongly_peaked_post", "beta_pre": 0.0, "beta_post": 5.0, "geom_nats": 2.772589, "KL_pre_nats": 0.000000, "KL_post_nats": 0.798635, "full_bound_nats": 3.571224, "typical_set_overestimates": false, "full_bound_J": 1.479182e-20, "typical_set_bound_J": 1.148392e-20},
+    {"case": "both_peaked", "beta_pre": 3.0, "beta_post": 3.0, "geom_nats": 2.772589, "KL_pre_nats": 0.314788, "KL_post_nats": 0.438757, "full_bound_nats": 2.896558, "typical_set_overestimates": false, "full_bound_J": 1.199739e-20, "typical_set_bound_J": 1.148392e-20}
+  ],
+"biased_binary_witness": {
+"p_pre": [0.75, 0.25],
+"p_post": [1.0],
+"typical_set_bound_nats": 0.693147,
+"KL_pre_nats": 0.130812,
+"full_bound_nats": 0.562335,
+"typical_set_overestimates_by_nats": 0.130812
+},
+"power_law_covering_scaling": {
+"fitted_slope_nats_per_dim": 2.302585,
+"theoretical_ln_L_over_eps": 2.302585,
+"r2": 1.00000000,
+"points": [
+    {"D_eff": 2, "D_prime": 1, "L_over_eps": 10.0, "bound_nats": 2.302585, "bound_J": 9.537185e-21},
+    {"D_eff": 4, "D_prime": 1, "L_over_eps": 10.0, "bound_nats": 6.907755, "bound_J": 2.861156e-20},
+    {"D_eff": 8, "D_prime": 1, "L_over_eps": 10.0, "bound_nats": 16.118096, "bound_J": 6.676030e-20},
+    {"D_eff": 12, "D_prime": 1, "L_over_eps": 10.0, "bound_nats": 25.328436, "bound_J": 1.049090e-19},
+    {"D_eff": 16, "D_prime": 1, "L_over_eps": 10.0, "bound_nats": 34.538776, "bound_J": 1.430578e-19},
+    {"D_eff": 20, "D_prime": 1, "L_over_eps": 10.0, "bound_nats": 43.749117, "bound_J": 1.812065e-19},
+    {"D_eff": 50, "D_prime": 1, "L_over_eps": 10.0, "bound_nats": 112.826670, "bound_J": 4.673221e-19},
+    {"D_eff": 100, "D_prime": 1, "L_over_eps": 10.0, "bound_nats": 227.955924, "bound_J": 9.441814e-19}
+    ]
+  },
+"refinement_degeneracy_mc": [
+    {"n_coords": 1, "r_sub": 4, "theoretical_Omega": 4, "observed_distinct_in_50k": 4},
+    {"n_coords": 2, "r_sub": 4, "theoretical_Omega": 16, "observed_distinct_in_50k": 16},
+    {"n_coords": 3, "r_sub": 4, "theoretical_Omega": 64, "observed_distinct_in_50k": 64},
+    {"n_coords": 4, "r_sub": 4, "theoretical_Omega": 256, "observed_distinct_in_50k": 256},
+    {"n_coords": 5, "r_sub": 4, "theoretical_Omega": 1024, "observed_distinct_in_50k": 1024}
+  ]
+}

@@ -2,6 +2,8 @@
 
 **2026 edition:** a rewrite of this paper as I would write it today, with AI-assisted checking. See [`2026-edition/`](2026-edition/) ([PDF](2026-edition/timing_inaccessibility_2026.pdf)). The published article remains the version of record.
 
+**New here?** Start with [Dimensional Unification](https://github.com/todd866/dimensional-unification). It explains the idea behind this work in plain words and lists the related repositories.
+
 **Work in progress:** what this line of work is growing into is in the [Workshop](https://github.com/todd866/workshop).
 
 **Resolving Maxwell's Demon for Continuous Biological Substrates**
